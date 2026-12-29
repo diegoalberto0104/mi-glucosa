@@ -1,0 +1,3 @@
+# Netlify publica solo app/ (nunca Code.gs ni los .md)
+[build]
+  publish = "app"
